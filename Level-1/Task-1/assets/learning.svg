@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Learning web development</title>
+  <desc id="desc">A laptop showing a simple web page, with code symbols nearby.</desc>
+  <rect width="640" height="360" rx="24" fill="#eaf2ff"/>
+  <circle cx="530" cy="75" r="35" fill="#c7d8ff"/>
+  <path d="M90 95h460" stroke="#b8c9ed" stroke-width="2" stroke-dasharray="7 9"/>
+  <rect x="150" y="78" width="340" height="210" rx="16" fill="#182b50"/>
+  <rect x="165" y="94" width="310" height="178" rx="8" fill="#fff"/>
+  <rect x="165" y="94" width="310" height="28" rx="8" fill="#dce8ff"/>
+  <circle cx="182" cy="108" r="4" fill="#f28b82"/><circle cx="197" cy="108" r="4" fill="#fbbc04"/><circle cx="212" cy="108" r="4" fill="#34a853"/>
+  <rect x="190" y="145" width="115" height="12" rx="6" fill="#315da8"/>
+  <rect x="190" y="170" width="245" height="8" rx="4" fill="#d5deec"/>
+  <rect x="190" y="188" width="210" height="8" rx="4" fill="#d5deec"/>
+  <rect x="190" y="215" width="82" height="28" rx="7" fill="#e7efff"/>
+  <path d="M125 294h390l-35 20H160z" fill="#315da8"/>
+  <text x="320" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#243b63">Build • Learn • Create</text>
+  <text x="85" y="165" font-family="monospace" font-size="28" font-weight="bold" fill="#315da8">&lt;/&gt;</text>
+  <text x="520" y="230" font-family="monospace" font-size="25" font-weight="bold" fill="#315da8">{ }</text>
+</svg>
