@@ -1,0 +1,123 @@
+$ink: #172943;
+$muted: #647187;
+$brand: #2459c5;
+$surface: #ffffff;
+$page: #f4f7fc;
+$radius: 16px;
+$space: 24px;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: $page;
+  color: $ink;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.topbar {
+  min-height: 68px;
+  padding: 0 clamp(18px, 7vw, 100px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: $surface;
+  border-bottom: 1px solid #e3eaf4;
+  color: #7b879a;
+  font-size: 13px;
+
+  .brand {
+    color: $ink;
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+
+    span { color: $brand; }
+  }
+}
+
+.layout {
+  width: min(1060px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 76px 0 88px;
+}
+
+.intro {
+  max-width: 720px;
+  margin-bottom: 42px;
+
+  .eyebrow {
+    color: $brand;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 14px 0;
+    color: $ink;
+    font-size: clamp(38px, 6vw, 58px);
+    line-height: 1.06;
+    letter-spacing: -1.8px;
+  }
+
+  p:not(.eyebrow) {
+    color: $muted;
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  .primary-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 18px;
+    border-radius: 9px;
+    background: $brand;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover { background: #19479f; }
+    &:focus-visible { outline: 3px solid #a9c4ff; outline-offset: 3px; }
+  }
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: $space;
+
+  .feature-card {
+    padding: 26px;
+    background: $surface;
+    border: 1px solid #e1e8f2;
+    border-radius: $radius;
+    box-shadow: 0 10px 28px rgba(30, 54, 90, .05);
+
+    .number {
+      color: $brand;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    h2 { margin: 16px 0 8px; font-size: 21px; }
+    p { margin: 0; color: $muted; line-height: 1.7; }
+  }
+}
+
+footer {
+  padding: 22px;
+  background: $surface;
+  border-top: 1px solid #e3eaf4;
+  color: #7b879a;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .layout { padding: 52px 0 60px; }
+  .feature-grid { grid-template-columns: 1fr; gap: 14px; }
+  .feature-grid .feature-card { padding: 22px; }
+}
