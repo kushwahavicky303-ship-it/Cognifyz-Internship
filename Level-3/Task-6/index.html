@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 6 | Form Validation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="form-intro">
+      <p class="eyebrow">Cognifyz Internship · Task 6</p>
+      <h1>Let's start a conversation.</h1>
+      <p>Complete the form below. JavaScript will check each field and show helpful feedback before submission.</p>
+      <div class="form-tip"><strong>Quick tip</strong><span>Use a valid email address and write a message of at least 10 characters.</span></div>
+    </section>
+    <section class="form-card" aria-labelledby="formTitle">
+      <h2 id="formTitle">Contact form</h2>
+      <form id="contactForm" novalidate>
+        <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Your name" aria-describedby="nameError"><small class="error" id="nameError"></small></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="emailError"><small class="error" id="emailError"></small></div>
+        <div class="field"><label for="topic">Topic</label><select id="topic" name="topic" aria-describedby="topicError"><option value="">Choose a topic</option><option>Project enquiry</option><option>Feedback</option><option>Other</option></select><small class="error" id="topicError"></small></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="How can we help?" aria-describedby="messageError"></textarea><small class="error" id="messageError"></small></div>
+        <button type="submit">Validate and submit</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
