@@ -47,13 +47,13 @@ Cognifyz-Internship/
 
 ## Progress
 
-- [ ] Task 1 — Basic HTML Page
-- [ ] Task 2 — Inline CSS Styling
-- [ ] Task 3 — Responsive Design
-- [ ] Task 4 — Interactive Button
-- [ ] Task 5 — API Integration
-- [ ] Task 6 — Form Styling & Validation
-- [ ] Task 7 — Bootstrap / Component Styling
-- [ ] Task 8 — CSS Preprocessing (Sass)
+- [x] Task 1 — Basic HTML Page
+- [x] Task 2 — Inline CSS Styling
+- [x] Task 3 — Responsive Design
+- [x] Task 4 — Interactive Button
+- [x] Task 5 — API Integration
+- [x] Task 6 — Form Styling & Validation
+- [x] Task 7 — Bootstrap / Component Styling
+- [x] Task 8 — CSS Preprocessing (Sass)
 
 Each task will be implemented and tested before it is marked complete.
