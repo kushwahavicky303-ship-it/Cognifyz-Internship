@@ -1,0 +1,13 @@
+{
+  "name": "cognifyz-task-8-sass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cognifyz internship task demonstrating Sass variables and nesting.",
+  "scripts": {
+    "build": "sass styles.scss styles.css --no-source-map",
+    "watch": "sass --watch styles.scss:styles.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}
