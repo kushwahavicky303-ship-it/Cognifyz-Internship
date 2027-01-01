@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fc;
+  color: #172943;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.topbar {
+  min-height: 68px;
+  padding: 0 clamp(18px, 7vw, 100px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #e3eaf4;
+  color: #7b879a;
+  font-size: 13px;
+}
+
+.topbar .brand {
+  color: #172943;
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.topbar .brand span { color: #2459c5; }
+
+.layout {
+  width: min(1060px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 76px 0 88px;
+}
+
+.intro { max-width: 720px; margin-bottom: 42px; }
+.intro .eyebrow { color: #2459c5; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+.intro h1 { margin: 14px 0; color: #172943; font-size: clamp(38px, 6vw, 58px); line-height: 1.06; letter-spacing: -1.8px; }
+.intro p:not(.eyebrow) { color: #647187; font-size: 17px; line-height: 1.75; }
+.intro .primary-link { display: inline-block; margin-top: 12px; padding: 12px 18px; border-radius: 9px; background: #2459c5; color: white; font-weight: 700; text-decoration: none; }
+.intro .primary-link:hover { background: #19479f; }
+.intro .primary-link:focus-visible { outline: 3px solid #a9c4ff; outline-offset: 3px; }
+
+.feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.feature-grid .feature-card { padding: 26px; background: #ffffff; border: 1px solid #e1e8f2; border-radius: 16px; box-shadow: 0 10px 28px rgba(30, 54, 90, .05); }
+.feature-grid .feature-card .number { color: #2459c5; font-size: 12px; font-weight: 800; }
+.feature-grid .feature-card h2 { margin: 16px 0 8px; font-size: 21px; }
+.feature-grid .feature-card p { margin: 0; color: #647187; line-height: 1.7; }
+
+footer { padding: 22px; background: #ffffff; border-top: 1px solid #e3eaf4; color: #7b879a; font-size: 13px; text-align: center; }
+
+@media (max-width: 700px) {
+  .layout { padding: 52px 0 60px; }
+  .feature-grid { grid-template-columns: 1fr; gap: 14px; }
+  .feature-grid .feature-card { padding: 22px; }
+}
