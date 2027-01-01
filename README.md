@@ -45,7 +45,7 @@ Cognifyz-Internship/
 - Visual Studio Code
 - Git and GitHub
 
-## Progress
+## Implementation status
 
 - [x] Task 1 — Basic HTML Page
 - [x] Task 2 — Inline CSS Styling
@@ -56,4 +56,4 @@ Cognifyz-Internship/
 - [x] Task 7 — Bootstrap / Component Styling
 - [x] Task 8 — CSS Preprocessing (Sass)
 
-Each task will be implemented and tested before it is marked complete.
+All eight task folders and their initial implementations are present. Browser-based visual and interaction testing is still required before final submission.
