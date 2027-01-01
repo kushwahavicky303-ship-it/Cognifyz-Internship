@@ -1,0 +1,46 @@
+name: Front-end task checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check Level-2/Task-4/script.js
+          node --check Level-3/Task-5/script.js
+          node --check Level-3/Task-6/script.js
+
+      - name: Build Sass stylesheet
+        working-directory: Level-4/Task-8
+        run: |
+          npm install
+          npm run build
+
+      - name: Verify required task files
+        run: |
+          test -f Level-1/Task-1/index.html
+          test -f Level-1/Task-1/assets/learning.svg
+          test -f Level-1/Task-2/index.html
+          test -f Level-2/Task-3/index.html
+          test -f Level-2/Task-3/styles.css
+          test -f Level-2/Task-4/index.html
+          test -f Level-3/Task-5/index.html
+          test -f Level-3/Task-6/index.html
+          test -f Level-4/Task-7/index.html
+          test -f Level-4/Task-8/index.html
+          test -f Level-4/Task-8/styles.scss
+          test -f Level-4/Task-8/styles.css
