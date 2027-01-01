@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive learning page built with HTML and CSS media queries.">
+  <title>Task 3 | Responsive Design</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">WebBasics</a>
+    <nav aria-label="Main navigation"><a href="#topics">Topics</a><a href="#about">About</a></nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Cognifyz Internship · Task 3</p>
+      <h1>One page. Every screen.</h1>
+      <p class="hero-copy">A responsive layout rearranges its content to stay clear and comfortable on phones, tablets, and desktops.</p>
+    </section>
+    <section id="topics" class="card-grid" aria-label="Web development topics">
+      <article class="card"><span class="card-number">01</span><h2>Structure</h2><p>Use semantic HTML to organise meaningful page content.</p></article>
+      <article class="card"><span class="card-number">02</span><h2>Layout</h2><p>Use flexible grids and spacing that adapt to available width.</p></article>
+      <article class="card"><span class="card-number">03</span><h2>Media queries</h2><p>Apply targeted styles when the viewport reaches a breakpoint.</p></article>
+    </section>
+    <section id="about" class="note"><h2>Try it yourself</h2><p>Resize the browser window. The cards move from three columns to two and then one column on smaller screens.</p></section>
+  </main>
+  <footer>Built with HTML and CSS media queries.</footer>
+</body>
+</html>
